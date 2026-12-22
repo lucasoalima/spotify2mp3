@@ -3,4 +3,4 @@ flask>=3.1,<4
 requests>=2.32,<3
 tekore~=5.5
 truststore>=0.10,<1
-yt-dlp>=2026.8.19
+yt-dlp>=2026.12.12
